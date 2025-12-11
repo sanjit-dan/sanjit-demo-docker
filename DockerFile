@@ -1,0 +1,4 @@
+FROM openjdk:17
+COPY target/sanjit-demo.jar /user/app
+WORKDIR /user/app/
+EXPOSE 8080
